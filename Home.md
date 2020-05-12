@@ -2,6 +2,10 @@ Welcome to the inky wiki!
 
 Note: Any work done that did not get pulled to the main inky project (which is plenty) can be found in the "unpulled work" folder in the code section of this repository.
 
+Carsen was able to pull a fix for inky files not properly being opened by the editor instead of the default text application.
+
+Anthony pulled a grammar fix for the word count.
+
 Currently Working on knot count! (Issue made by Anthony)
 https://github.com/inkle/inky/issues/263
 Update: Knot count ended up being unpulled as a result of being done first by the project coordinator.
